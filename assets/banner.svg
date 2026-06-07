@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200">
+  <rect width="800" height="200" fill="#0d1117"/>
+  <rect x="1" y="1" width="798" height="198" fill="none" stroke="#30363d" stroke-width="2" rx="12"/>
+  <text x="400" y="70" text-anchor="middle" fill="#f0f6fc" font-family="Arial,sans-serif" font-size="36" font-weight="bold">督 导 · A分表自动填写</text>
+  <text x="400" y="110" text-anchor="middle" fill="#8b949e" font-family="Arial,sans-serif" font-size="18">拖入名单 → 自动匹配 → 预览确认 → 写入</text>
+  <text x="400" y="150" text-anchor="middle" fill="#58a6ff" font-family="monospace" font-size="14">「不为空就保留原信息，用顿号追加。」</text>
+</svg>
